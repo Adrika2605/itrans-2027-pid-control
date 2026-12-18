@@ -1,0 +1,4 @@
+﻿Controller,Pairs,Saving %,Bootstrap 95% CI %
+RNSGA-II,45,-4.76,-7.62 to -2.14
+AGE-MOEA-II,45,-2.49,-4.86 to -0.29
+SMPSO,45,-2.23,-4.13 to -0.46

@@ -1,0 +1,5 @@
+﻿Family,Design,Count
+Tilt and payload,"θ₀ = ±3°, ±5°, ±8° crossed with payload 0, 10, 20 kg",18
+Push,"Peak F = ±50, ±100 N crossed with payload 0, 20 kg; θ₀ = 3°",8
+Motor,"R ×1.25; K_t,K_e ×0.85; V_max ×0.85; all three jointly; payload 0, 20 kg",8
+Joint uncertainty,100 shared draws; independent uniform factors specified below,100

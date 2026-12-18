@@ -1,0 +1,26 @@
+Executed 20261104T141537 on MATLAB 25.2.0.3360999 (R2025b) Update 7
+{Error using assert
+Solver failed without trace
+
+Error in run_robust (line 48)
+  assert(isfield(r,'t'),'Solver failed without trace');
+  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run (line 112)
+evalin('caller', strcat(scriptStem, ';'));
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+Executed 20261104T141708 on MATLAB 25.2.0.3360999 (R2025b) Update 7
+Completed 10/134 scenarios
+Completed 20/134 scenarios
+Completed 30/134 scenarios
+Completed 40/134 scenarios
+Completed 50/134 scenarios
+Completed 60/134 scenarios
+Completed 70/134 scenarios
+Completed 80/134 scenarios
+Completed 90/134 scenarios
+Completed 100/134 scenarios
+Completed 110/134 scenarios
+Completed 120/134 scenarios
+Completed 130/134 scenarios
+Completed 536 robustness simulations and 20 convergence reruns.

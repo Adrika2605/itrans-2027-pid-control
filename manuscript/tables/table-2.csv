@@ -1,0 +1,7 @@
+﻿Setting,Value
+Algorithms,"RNSGAII, AGEMOEAII, SMPSO in PlatEMO"
+Seeds; population; budget,101–105; 30 candidates; 300 evaluations per run
+Initialization,"Uniform within bounds; first candidate is PD [260, 0, 40]"
+r-dominance preferences,"Point [0.016618, 9.317135], weights [1,1], δ = 0.1"
+HV reference,"[0.06 rad s², 30 J], fixed across runs"
+Selection,Minimum Euclidean distance from pooled normalized ideal

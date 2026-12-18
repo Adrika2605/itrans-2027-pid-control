@@ -1,0 +1,6 @@
+* -text
+*.png binary
+*.fig binary
+*.mat binary
+*.pdf binary
+*.docm binary
