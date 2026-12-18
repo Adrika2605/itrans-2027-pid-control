@@ -32,7 +32,7 @@ analyze_results
 
 The archived run used MATLAB R2025b Update 7. Analysis calls `prctile`. The runner executes 536 simulations plus 20 solver checks. The [methods notes](research/README.md) explain the physical assumptions and metrics. The [log](research/results/execution.log) records an earlier failed attempt followed by the completed run.
 
-**Optional full time histories** are in the [V4 data release](https://github.com/Adrika2605/itrans-2027-pid-control/releases/tag/v4-data). Save `robustness.mat` in `research/results/` to restore the full 535 MB archive. The figures and summary analysis work without this file.
+**Optional full time histories** can be generated with `run_robust`. It creates `research/results/robustness.mat` (about 535 MB). The repository and [V4 download](https://github.com/Adrika2605/itrans-2027-pid-control/releases/tag/v4-data) contain all 536 rows of metrics and the four complete Figure 2 time histories. The original full MAT file is stored separately by the authors. Its checksum in the archive manifest identifies that original file only. A new run may produce a different checksum.
 
 For a quick archive check, run `python verify_archive.py` from the repository root before regenerating any files. This uses the Python standard library to check the original research file hashes, scenario and run counts, selected table values and refinement agreement. It skips the optional MAT file when absent.
 
