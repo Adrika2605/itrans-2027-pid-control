@@ -1,0 +1,10 @@
+# V4 revision checklist
+
+Page numbers refer to the [supplied PDF](manuscript/paper.pdf). These notes leave the source files as received.
+
+1. **Align uncertainty ranges on pages 5–6 and 9.** The paragraph after Table 1 says “±20% to ±40%”. The [runner](research/run_robust.m) samples resistance from 1.00–1.30 times nominal, inductance from 0.90–1.10, and both the common motor constant factor and voltage ceiling factor from 0.85–1.00. Use those bounds for the random tests. Table 3 separately gives the fixed motor cases.
+2. **Correct the outer-loop description on page 6.** Section 3.2 points to Eq. (5) for the position loop. The reference command appears in Eq. (7). Remove the repeated derivative gain. The [implementation](research/RobustFitness.m) uses 0.03 rad/m for position and 0.10 rad·s/m for velocity. Retain the pole-placement claim only if the tuning derivation is available.
+3. **Clarify provenance on page 8.** Replace “inspected in this session” with a description of the archived 15 optimizer runs and the separate fixed-controller study. Use five seed blocks for optimizer comparisons and 100 common draws for the random robustness comparisons.
+4. **Review the page breaks in Tables 5 and 8.** Rows span pages 10–11 and 12–13. Keep each table together or repeat its header after revisions.
+5. **Separate the observed energy result from its proposed cause on page 13.** The 45 paired cases show higher average energy use for the optimized controllers. The table alone cannot establish narrower stability margins or sustained oscillations. Support that explanation with a margin analysis and current traces across paired cases, or describe it as a hypothesis. The +100 N example in Figure 2 belongs to the deterministic tests.
+6. **Keep both denominators visible.** Of 100 random scenarios, PD passed 45, rNSGAII 57, AGE-MOEA-II 55 and SMPSO 54. Across the same 45 jointly feasible cases, mean energy use increased by 4.76%, 2.49% and 2.23% relative to PD. Table 8 expresses these increases as negative savings.
