@@ -1,9 +1,23 @@
 # Energy-aware PID control for a two-wheeled self-balancing vehicle
 
-**iTRANS 2027 · V4 revision files**
-[Editable Word manuscript](manuscript/iTRANS_2027_V4_Final.docm) · [16-page PDF](manuscript/paper.pdf) · [Eight editable tables](manuscript/tables) · [Figures](research/figures) · [Revision checklist](REVISION.md)
+## Start here
 
-Use **Code → Download ZIP** for a working copy, or clone this private repository. Save a new Word copy for edits and use the PDF as a layout reference. The supplied DOCM contains no embedded VBA project. Word can save a working copy as DOCX. Keep each table's fractions as text when importing CSVs into Excel to prevent date conversion.
+For the **iTRANS 2027 V4 revision**, use **Code → Download ZIP** and extract the folder. You can revise the paper and check the reported results without running MATLAB.
+
+1. **Read [REVISION.md](REVISION.md)** for the page-by-page checklist. Start with the motor uncertainty ranges on pages 5–6 and the equation reference on page 6.
+2. **Edit a copy of [iTRANS_2027_V4_Final.docm](manuscript/iTRANS_2027_V4_Final.docm)** in Word. Save it as a new DOCX to preserve the original.
+3. **Compare with [paper.pdf](manuscript/paper.pdf)** for the original page numbers, equations, table breaks and figure placement.
+
+| If you need to… | Open |
+| --- | --- |
+| Replace a graph or edit a table | [Figures](research/figures) for PNGs and vector PDFs · [Tables 1–8](manuscript/tables) for editable CSVs |
+| Check the PID gains and baseline | [SelectedControllers.csv](research/original/SelectedControllers.csv) and [nominal_regression.csv](research/results/nominal_regression.csv) |
+| Check how often each controller passed | [robustness_summary.csv](research/results/robustness_summary.csv) for counts · [robustness.csv](research/results/robustness.csv) for individual cases |
+| Check the energy claim in the abstract and Table 8 | [paired_uncertainty.csv](research/results/paired_uncertainty.csv) for the 45 jointly feasible cases. Negative savings mean higher energy use than PD. |
+| Review the model and test conditions | [RobustFitness.m](research/RobustFitness.m) for equations and limits · [run_robust.m](research/run_robust.m) for the 134 scenarios |
+| Regenerate the graphs from saved results | [analyze_results.m](research/analyze_results.m) in a separate working copy. It overwrites the plots and summary files. |
+
+**Excel tip** · Import fractions such as `10/18` as text to prevent Excel from turning them into dates.
 
 ## Where each result comes from
 
