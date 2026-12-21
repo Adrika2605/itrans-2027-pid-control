@@ -1,6 +1,19 @@
 # Energy-aware PID control for a two-wheeled self-balancing vehicle
 
-## Start here
+## Paper 517 | Revised analysis
+
+The [MATLAB model](research/original/SegwayFitness.m), [robustness model](research/RobustFitness.m), [15 optimization runs](optimization-archive), [selected gains](research/original/SelectedControllers.csv), [134 scenarios](research/results/scenarios.csv) and [536 controller evaluations](research/results/robustness.csv) support the revised manuscript. Use the reproduction instructions below in a working copy.
+
+- Section 9: [Sensitivity correlations](analysis517/517_sensitivity.csv) for the 100 shared random scenarios.
+- Section 10: [Energy components and recovery records](analysis517/energy517.csv) for the same scenarios, one row per controller per draw. ExternalWork_J_x and ExternalWork_J_y represent the trace and metrics exports respectively.
+
+Use Family 4. Correlate absolute tilt, absolute push and the other five raw inputs separately with Feasible (1 = pass). For energy, restrict to CommonFeasible and compute mean Copper_J and Battery_J by controller. Divide each copper mean difference from PD by the corresponding battery mean difference. For recovery, keep scenarios with finite Recovery_s for all four controllers. Energy records come from the saved MATLAB traces. No optimizer reruns.
+
+The manuscript, revision checklist, table numbers and figure references below describe the earlier V4 draft. Use the data links above for the revised analysis.
+
+## Earlier V4 archive
+
+
 
 For the **iTRANS 2027 V4 revision**, use **Code → Download ZIP** and extract the folder. You can revise the paper and check the reported results without running MATLAB.
 
